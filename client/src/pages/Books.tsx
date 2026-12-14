@@ -35,7 +35,7 @@ const featuredBooks = [
   {
     title: "Earth Day Carol",
     img: "/images/earth-day-carol-illustration.jpg",
-    buyUrl: "https://www.amazon.com/Zippy-Brain-Inc-Earth-Carol/dp/B00BQ0ZQ70",
+    buyUrl: "https://youtu.be/HDZ9wNBEmnU?si=KyI0YpvM2QY32gDS",
     badge: "Picture Book App",
     badgeBg: "#1A8C7A",
     badgeColor: "white",
@@ -131,7 +131,7 @@ export default function Books() {
                   <p style={{ fontFamily: "'Barlow', sans-serif", fontSize: "0.875rem", color: "rgba(15,27,45,0.7)", lineHeight: 1.6 }}>{book.desc}</p>
                   <p style={{ fontFamily: "'Barlow Condensed', sans-serif", fontWeight: 700, fontSize: "0.8rem", color: "#E8531D", letterSpacing: "0.04em" }}>{book.review}</p>
                   <a href={book.buyUrl} className="btn-pill btn-pill-navy no-underline mt-auto text-center" style={{ fontSize: "0.8rem", padding: "0.55rem 1.25rem" }}>
-                    {book.title === "Piñata Moon" ? "Buy Now" : book.title === "Songcoming" ? "Buy Now" : "Buy Online"}
+                    {book.title === "Piñata Moon" ? "Buy Now" : book.title === "Songcoming" ? "Buy Now" : book.title === "Earth Day Carol" ? "Watch the Video" : "Buy Online"}
                   </a>
                 </div>
               </div>

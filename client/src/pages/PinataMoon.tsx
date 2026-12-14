@@ -74,7 +74,15 @@ export default function PinataMoon() {
                 >
                   IndieBound.org
                 </a>
-                {/* Reader guide PDF unavailable — re-add when file is re-uploaded to /images/ */}
+                <a
+                  href="/files/Pinata-Moon-Reader-Guide.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-pill no-underline text-center"
+                  style={{ fontSize: "0.85rem", backgroundColor: "#1A8C7A", color: "white", fontFamily: "'Barlow Condensed', sans-serif", fontWeight: 800, letterSpacing: "0.08em", textTransform: "uppercase" }}
+                >
+                  Reader&rsquo;s Guide (PDF)
+                </a>
                 <a
                   href="https://www.amazon.com/Pi%C3%B1ata-Moon-Torran-Anderson/dp/1733780904"
                   target="_blank"
