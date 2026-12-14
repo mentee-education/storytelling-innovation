@@ -18,6 +18,17 @@ const newsItems = [
     featured: true,
   },
   {
+    date: "October 31, 2026",
+    category: "Review",
+    categoryColor: "#7B2D8E",
+    title: "Arizona Daily Star Review of Songcoming",
+    excerpt:
+      "Don’t let anyone tell you you can’t get young people to read poetry. Just give them poetry that tells a story that includes injustice, danger, romance, and a touch of the supernatural. Like “Songcoming.”",
+    img: "/images/news-songcoming-az-daily-star.png",
+    link: "https://tucson.com/life-entertainment/local/article_5e6caa81-9704-4609-9473-ee35ded18474.html",
+    featured: false,
+  },
+  {
     date: "October 2026",
     category: "Review",
     categoryColor: "#7B2D8E",

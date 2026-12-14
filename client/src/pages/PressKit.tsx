@@ -150,7 +150,7 @@ export default function PressKit() {
                 Torran Anderson
               </h2>
               <p style={{ fontFamily: "'Barlow', sans-serif", fontSize: "1.05rem", lineHeight: 1.8, color: "rgba(10,22,40,0.8)", marginBottom: "1.5rem" }}>
-                Torran Anderson is the founder of the Center for Storytelling Innovation. His YA novel-in-verse, <em>Pi&ntilde;ata Moon</em>, won the Paterson Prize for Books for Young People. He has published over 50 books, and the environmental story app <em>Earth Day Carol</em>. Forthcoming books include the YA novel-in-verse <em>Songcoming</em> (West 44 Books) and the environmental picture book <em>Song of the Santa Cruz River</em> (Desert Ink Press).
+                Torran Anderson is the founder of the Center for Storytelling Innovation. His YA novel-in-verse, <em>Pi&ntilde;ata Moon</em>, won the Paterson Prize for Books for Young People. He has published over 50 books, and the environmental story app <em>Earth Day Carol</em>. Current books include the YA novel-in-verse <em>Songcoming</em> (West 44 Books) and the environmental picture book <em>Song of the Santa Cruz River</em> (Desert Ink Press).
               </p>
               <p style={{ fontFamily: "'Barlow', sans-serif", fontSize: "1.05rem", lineHeight: 1.8, color: "rgba(10,22,40,0.8)", marginBottom: "2rem" }}>
                 Torran is open to working on books, games, and community engagement projects.

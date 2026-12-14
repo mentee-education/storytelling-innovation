@@ -16,6 +16,11 @@ const reviews = [
     source: "https://www.slj.com/review/songcoming-100011183",
   },
   {
+    quote: "Don’t let anyone tell you you can’t get young people to read poetry. Just give them poetry that tells a story that includes injustice, danger, romance, and a touch of the supernatural.\n\nLike “Songcoming.”\n\n“Songcoming” is Torran Anderson’s second Young Adult HI/LO (High-Interest/Low-Readability) novel-in-verse. Anderson, the director of the Center for Storytelling Innovation, writes that, as a struggling reader himself, he writes to connect with teen/adult readers who struggle.\n\nYou don’t, however, have to have reading issues to be enchanted by this tale.\n\nThe first poem (“Bad News”) introduces the problem: “Father hasn’t smiled/ since Mother died…./” it reads, \"He looks at me / for the first time/ in a week. ‘Eve,/ I found you/ a husband.’”\n\nEve does not want a husband. She does not want to marry. She dreams of living alone by the sea. Her chosen husband is the blacksmith’s son. He’s stupid and smells. Eve will be given to him in exchange for wine and an old cow. The blacksmith comes to their hut, measures her hips, and pronounces her ready to breed “strong blacksmiths.” Eve has no options.\n\nThe tale is set in a foggy, indistinct past, on a farm near a creek that flows to the sea. Eve’s father, always drunk, has failed at farming. To earn the pittance he’ll drink away, Eve takes in village laundry to wash in the creek. Which might provide her with some options.\n\nIt’s on that creek that Eve senses a presence.\n\nFirst she sees nothing. Then she glimpses a face under the water. It disappears. Finally, it materializes into a handsome, muscular man with sky-blue eyes and a powerful tail.\n\nHer father had told her there were no sprites in the waters nearby, but to beware of merfolk.\n\nEve will find nothing to be wary of when she leans into the lake to sip a drink of water, and Merman Oorin rises to the spot to gently kiss her. Her father and coarse husband-to-be can be counted on to create trouble.\n\nAnderson’s decision to narrate the HI/LO tale in poetry can serve both reluctant and eager readers. Most poems, each relating a single scene, are no more than a page long, and drive the action in short, visualizable, concise stanzas.\n\nThe title, “Songcoming,” refers to the rite of passage that Oorin is on — to travel the seas until he finds his song. How suitable that is for discovering the joys of literacy.",
+    attribution: "— Christine Wald-Hopkins, Arizona Daily Star",
+    source: "https://tucson.com/life-entertainment/local/article_5e6caa81-9704-4609-9473-ee35ded18474.html",
+  },
+  {
     quote: `Her character is an inspiration for today's young women. I think this book is an easy to follow poetry introduction for young readers, with a unique take on historical mythology. Eve and Oorin show what forming decisions means for youth romance, as well as how family pasts and vulnerability can create something new.`,
     attribution: "— Amelia Sommerhauser, Pine Reads Review",
     source: "https://www.pinereadsreview.com/blog/songcoming-torran-anderson/",
@@ -337,7 +342,7 @@ export default function Songcoming() {
                 minHeight: "200px",
               }}
             >
-              <p style={{ fontFamily: "'Barlow', sans-serif", fontSize: "0.975rem", lineHeight: 1.8, color: "rgba(255,255,255,0.85)", marginBottom: "1rem", fontStyle: "italic" }}>
+              <p style={{ fontFamily: "'Barlow', sans-serif", fontSize: "0.975rem", lineHeight: 1.8, color: "rgba(255,255,255,0.85)", marginBottom: "1rem", fontStyle: "italic", whiteSpace: "pre-line" }}>
                 {reviews[reviewIdx].quote}
               </p>
               <p style={{ fontFamily: "'Barlow Condensed', sans-serif", fontWeight: 700, fontSize: "0.85rem", color: "#F5C842", letterSpacing: "0.05em" }}>
@@ -371,6 +376,17 @@ export default function Songcoming() {
               >
                 →
               </button>
+            </div>
+            <div style={{ textAlign: "center", marginTop: "2.5rem" }}>
+              <a
+                href="/files/Songcoming-Mini-Reading-Guide.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-pill btn-pill-orange no-underline"
+                style={{ fontSize: "0.85rem" }}
+              >
+                Download the Mini Reading Guide (PDF)
+              </a>
             </div>
           </div>
         </div>
