@@ -51,7 +51,7 @@ export default function About() {
                 Torran Anderson is the founder of the Center for Storytelling Innovation. His YA novel-in-verse, <em>Piñata Moon</em>, won the Paterson Prize for Books for Young People. He has published over 50 books, and the environmental story app <em>Earth Day Carol</em>.
               </p>
               <p style={{ fontFamily: "'Barlow', sans-serif", fontSize: "1rem", lineHeight: 1.8, color: "rgba(255,255,255,0.92)", marginBottom: "1.75rem" }}>
-                Forthcoming books include the YA novel-in-verse <em>Songcoming</em> (West 44 Books) and the environmental picture book <em>Song of the Santa Cruz River</em> (Desert Ink Press). Torran is open to working on books, games, and community engagement projects.
+                Current books include the YA novel-in-verse <em>Songcoming</em> (West 44 Books) and the environmental picture book <em>Song of the Santa Cruz River</em> (Desert Ink Press). Torran is open to working on books, games, and community engagement projects.
               </p>
               <blockquote style={{ borderLeft: "4px solid #F5C842", paddingLeft: "1.25rem", marginBottom: "1.75rem" }}>
                 <p style={{ fontFamily: "'Barlow', sans-serif", fontSize: "1.05rem", fontStyle: "italic", color: "white", lineHeight: 1.65 }}>
